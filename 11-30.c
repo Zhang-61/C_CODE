@@ -134,11 +134,12 @@
 // }
 
 
-int main()
-{
-    char arr[20] = {0};
-    char*p = arr;
-    fgets(p,10,stdin);
-    printf("%s",arr);
-    return 0;
-}
+
+// int main()
+// {
+//     char arr[20] = {0};
+//     char*p = arr;
+//     fgets(p,10,stdin);
+//     printf("%s",arr);
+//     return 0;
+// }
